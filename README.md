@@ -1,6 +1,6 @@
 # m3rrychristm4s
 
-21 security issues I reported to Apple in December 2026.
+22 security issues I reported to Apple in December 2026.
 
 **[m3rrychristm4s.com](https://m3rrychristm4s.com)** shows when I sent each report, its general type, and how severe I think it is. That's all I'm sharing. I won't post details, before or after a fix.
 
